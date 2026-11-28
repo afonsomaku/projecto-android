@@ -160,10 +160,10 @@ div.video {
 
 .video iframe {
   position: absolute;
-  top: 3%;
-  left: 1%;
-  width:97%;
-  height: 93%;
+  top: 5%;
+  left: 5%;
+  width:90%;
+  height: 90%;
 }
   
 aside {
