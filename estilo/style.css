@@ -191,7 +191,17 @@ aside h3 {
 aside ul {
   list-style-position: inside;
   columns: 2;
+  column-gap: 12px;
   list-style-type: "\2714\00A0\00A0";
+  padding-left: 0;
+  text-align: left;
+}
+
+aside ul li {
+  text-align: left;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  break-inside: avoid;
 }
 
 footer {
